@@ -6,7 +6,37 @@
 
 ## Table of Contents
 
-[Fundamentals](#programming-fundamentals) | [Languages](#programming-languages) | [Web Frontend](#web-development-frontend) | [Databases](#databases) | [Data Structures](#data-structures) | [Algorithms](#algorithms) | [ML & AI](#machine-learning-ai) | [Cloud & DevOps](#cloud-computing-devops) | [Networking](#networking) | [Security](#security-cryptography) | [Architecture](#software-architecture-design) | [Dev Methodologies](#development-methodologies-practices) | [OS & Systems](#operating-systems-systems) | [Compilers](#compilers-language-design) | [Testing & QA](#testing-quality-assurance) | [Performance](#performance-optimization) | [Formal Methods](#formal-methods-verification) | [Graphics & Rendering](#graphics-rendering) | [Data Engineering](#data-engineering-big-data) | [BI & Analytics](#business-intelligence-analytics) | [Distributed Systems](#distributed-systems) | [Type Theory](#type-theory-category-theory) | [Robotics](#robotics-automation) | [Quant Finance](#quantitative-finance-trading) | [Emerging Tech](#specialized-emerging-technologies) | [GIS](#geospatial-information-systems-gis) | [Bioinformatics](#bioinformatics-computational-biology) | [SysAdmin & IT Ops](#systems-administration-it-operations) | [Hardware & Architecture](#hardware-computer-architecture) | [Network Protocols](#network-protocols) | [Storage](#storage-persistence)
+* [Fundamentals](#programming-fundamentals)
+* [Languages](#programming-languages)
+* [Web Frontend](#web-development---frontend)
+* [Databases](#databases)
+* [Data Structures](#data-structures)
+* [Algorithms](#algorithms)
+* [ML & AI](#machine-learning--ai)
+* [Cloud & DevOps](#cloud-computing--devops)
+* [Networking](#networking)
+* [Security](#security--cryptography)
+* [Architecture](#software-architecture--design)
+* [Dev Methodologies](#development-methodologies--practices)
+* [OS & Systems](#operating-systems--systems)
+* [Compilers](#compilers--language-design)
+* [Testing & QA](#testing--quality-assurance)
+* [Performance](#performance--optimization)
+* [Formal Methods](#formal-methods--verification)
+* [Graphics & Rendering](#graphics--rendering)
+* [Data Engineering](#data-engineering--big-data)
+* [BI & Analytics](#business-intelligence--analytics)
+* [Distributed Systems](#distributed-systems)
+* [Type Theory](#type-theory--category-theory)
+* [Robotics](#robotics--automation)
+* [Quant Finance](#quantitative-finance--trading)
+* [Emerging Tech](#specialized--emerging-technologies)
+* [GIS](#geospatial-information-systems-gis)
+* [Bioinformatics](#bioinformatics--computational-biology)
+* [SysAdmin & IT Ops](#systems-administration--it-operations)
+* [Hardware & Architecture](#hardware--computer-architecture)
+* [Network Protocols](#network-protocols)
+* [Storage](#storage--persistence)
 
 ---
 
